@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Guild Election 2026 | Voter Registration</title>
+</head>
+<body>
+  <header>
+    <h1>Voter Registration</h1>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="candidates.html">Candidates</a></li>
+        <li><a href="register.html">Voter Registration</a></li>
+        <li><a href="vote.html">Voting</a></li>
+        <li><a href="results.html">Results &amp; Timetable</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Demonstration Voter Registration Form</h2>
+      <p>
+        <strong>Instructions:</strong> Please enter <em>fictional or demonstration details only</em>.
+        This form is a front-end HTML demonstration and does not store real voter records or connect to a database.
+      </p>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Voter Details (Demonstration Only)</legend>
+
+          <p>
+            <label for="full-name">Full Name:</label><br>
+            <input type="text" id="full-name" name="full_name" placeholder="e.g. Demo Student One" required>
+          </p>
+
+          <p>
+            <label for="reg-number">Registration Number:</label><br>
+            <input type="text" id="reg-number" name="reg_number" placeholder="e.g. S25B13/001" required>
+          </p>
+
+          <p>
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" placeholder="e.g. demo.voter@example.edu" required>
+          </p>
+
+          <p>
+            <label for="programme">Programme:</label><br>
+            <select id="programme" name="programme" required>
+              <option value="">-- Select Programme --</option>
+              <option value="bsed">Bachelor of Science with Education</option>
+              <option value="baed">Bachelor of Arts with Education</option>
+              <option value="bit">Bachelor of Information Technology</option>
+              <option value="bba">Bachelor of Business Administration</option>
+              <option value="llb">Bachelor of Laws</option>
+            </select>
+          </p>
+
+          <fieldset>
+            <legend>Year of Study</legend>
+            <input type="radio" id="year1" name="year_of_study" value="Year 1" required>
+            <label for="year1">Year 1</label><br>
+
+            <input type="radio" id="year2" name="year_of_study" value="Year 2">
+            <label for="year2">Year 2</label><br>
+
+            <input type="radio" id="year3" name="year_of_study" value="Year 3">
+            <label for="year3">Year 3</label><br>
+
+            <input type="radio" id="year4" name="year_of_study" value="Year 4">
+            <label for="year4">Year 4</label>
+          </fieldset>
+
+          <p>
+            <input type="checkbox" id="terms" name="terms_confirmed" required>
+            <label for="terms">I confirm that I understand this is a demonstration form and agree to the election eligibility rules.</label>
+          </p>
+
+          <p>
+            <button type="submit">Register</button>
+            <button type="reset">Clear</button>
+          </p>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Student Election Information Portal (ICT 2135 Demonstration Project)</p>
+  </footer>
+</body>
+</html>
