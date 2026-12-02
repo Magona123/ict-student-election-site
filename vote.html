@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Guild Election 2026 | Cast Your Vote</title>
+</head>
+<body>
+  <header>
+    <h1>Electronic Ballot (Demonstration)</h1>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="candidates.html">Candidates</a></li>
+        <li><a href="register.html">Voter Registration</a></li>
+        <li><a href="vote.html">Voting</a></li>
+        <li><a href="results.html">Results &amp; Timetable</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Voting Instructions</h2>
+      <p>
+        Select <strong>only one candidate for each position</strong> below. This voting interface is for
+        academic demonstration only; no real votes or real voter credentials are collected.
+      </p>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Position 1: Guild President (Choose One)</legend>
+          <input type="radio" id="pres-sarah" name="president" value="Sarah Namukasa" required>
+          <label for="pres-sarah">Sarah Namukasa</label><br>
+
+          <input type="radio" id="pres-brian" name="president" value="Brian Okello">
+          <label for="pres-brian">Brian Okello</label><br>
+
+          <input type="radio" id="pres-david" name="president" value="David Kato">
+          <label for="pres-david">David Kato</label>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+          <legend>Position 2: Vice President (Choose One)</legend>
+          <input type="radio" id="vp-grace" name="vice_president" value="Grace Akello" required>
+          <label for="vp-grace">Grace Akello</label><br>
+
+          <input type="radio" id="vp-peter" name="vice_president" value="Peter Mugisha">
+          <label for="vp-peter">Peter Mugisha</label>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+          <legend>Position 3: General Secretary (Choose One)</legend>
+          <input type="radio" id="sec-daniel" name="secretary" value="Daniel Wasswa" required>
+          <label for="sec-daniel">Daniel Wasswa</label><br>
+
+          <input type="radio" id="sec-ruth" name="secretary" value="Ruth Nabirye">
+          <label for="sec-ruth">Ruth Nabirye</label>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+          <legend>Position 4: Finance &amp; Treasurer (Choose One)</legend>
+          <input type="radio" id="fin-faith" name="treasurer" value="Faith Kyomuhendo" required>
+          <label for="fin-faith">Faith Kyomuhendo</label><br>
+
+          <input type="radio" id="fin-samuel" name="treasurer" value="Samuel Ouma">
+          <label for="fin-samuel">Samuel Ouma</label>
+        </fieldset>
+
+        <p>
+          <input type="checkbox" id="vote-declaration" name="vote_declaration" required>
+          <label for="vote-declaration">I declare that my selections above represent a demonstration vote cast freely for one candidate per position.</label>
+        </p>
+
+        <p>
+          <button type="submit">Submit Vote</button>
+          <button type="reset">Reset Choices</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Student Election Information Portal (ICT 2135 Demonstration Project)</p>
+  </footer>
+</body>
+</html>
